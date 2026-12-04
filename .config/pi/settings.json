@@ -1,7 +1,7 @@
 {
   "$schema": "https://pi.dev/schemas/settings.schema.json",
   "defaultProvider": "openrouter",
-  "defaultModel": "~z-ai/glm-flash-latest",
+  "defaultModel": "~deepseek/deepseek-v4-flash-latest",
   "defaultThinkingLevel": "high",
   "enabledModels": [
     "openrouter/openrouter/auto",
@@ -38,7 +38,6 @@
     "openrouter/z-ai/glm-5.3-flash",
     "openrouter/z-ai/glm-5.3-flashx"
   ],
-  "showCacheMissNotices": true,
   "cacheWarming": "streaming",
   "steeringMode": "all",
   "followUpMode": "all",
@@ -83,23 +82,23 @@
     "mermaid": "streaming"
   },
   "subagents": {
-    "defaultModel": "~z-ai/glm-flash-latest",
+    "defaultModel": "~deepseek/deepseek-v4-flash-latest",
     "defaultThinking": "medium",
     "agentOverrides": {
       "scout": {
-        "model": "~z-ai/glm-flash-latest"
+        "model": "~deepseek/deepseek-v4-flash-latest"
       },
       "worker": {
-        "model": "~z-ai/glm-flash-latest"
+        "model": "~deepseek/deepseek-v4-flash-latest"
       },
       "researcher": {
-        "model": "~z-ai/glm-flash-latest"
+        "model": "~deepseek/deepseek-v4-flash-latest"
       },
       "evidence-auditor": {
-        "model": "~z-ai/glm-flash-latest"
+        "model": "~deepseek/deepseek-v4-flash-latest"
       },
       "delegate": {
-        "model": "~z-ai/glm-flash-latest"
+        "model": "~deepseek/deepseek-v4-flash-latest"
       },
       "reviewer": {
         "model": "~z-ai/glm-flash-latest",

@@ -14,6 +14,7 @@
     "go_lint": "allow",
     "go_mod": "allow",
     "go_test": "allow",
+    "godot": "allow",
     "grep": "allow",
     "jq": "allow",
     "lens_diagnostics": "allow",

@@ -5,6 +5,9 @@
 # (which also serves the GDScript language server on localhost:6005 for
 # nvim-lspconfig's gdscript client) and running the project.
 
+# Skip godot for now. Use the vendored version.
+return
+
 _GODOT_FLATPAK=org.godotengine.Godot
 
 _godot_flatpak_ensure_deps() {

@@ -6,7 +6,6 @@ declare -A _REQUIRED_FLATPAK_REMOTES=(
 _REQUIRED_FLATPAKS=(
   "io.github.kardbord.dev"
   "org.freedesktop.Sdk"
-  "org.freedesktop.Sdk.Extension.bazel"
   "org.freedesktop.Sdk.Extension.dotnet10"
   "org.freedesktop.Sdk.Extension.golang"
   "org.freedesktop.Sdk.Extension.llvm22"
